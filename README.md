@@ -1,2 +1,0 @@
-# AKASH-calculator
-Calculate anything 
